@@ -1,0 +1,1557 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>社内ITサポート手順書 - Business Automation Handson</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans+JP:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"IBM Plex Sans JP";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+   <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../../assets/javascripts/glightbox.min.js"></script></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#it" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Business Automation Handson" class="md-header__button md-logo" aria-label="Business Automation Handson" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Business Automation Handson
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              社内ITサポート手順書
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../wxoagent/index.md" class="md-tabs__link">
+          
+  
+  
+  watsonx Orchestrate Agentic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../wxo_usecase/" class="md-tabs__link">
+          
+  
+  
+  watsonx Orchestrate Usecase
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../wxo_adk/" class="md-tabs__link">
+          
+  
+  
+  watsonx Orchestrate ADK
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../wxo_adk/index_copy2/" class="md-tabs__link">
+          
+  
+  
+  watsonx Orchestrate ADK2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+  watsonx Orchestrate AgentOps
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Business Automation Handson" class="md-nav__button md-logo" aria-label="Business Automation Handson" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Business Automation Handson
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    watsonx Orchestrate Agentic
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            watsonx Orchestrate Agentic
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    はじめに
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/intro.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab0 intro
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/agent.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab1 agent
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/tool.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab2 tool
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/flow-userActivity.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab3 flow user activity
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/prebuild.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab4 prebuild jira
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/prebuild-box.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab4 prebuild box
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/multi.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab5 multiagents
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxoagent/flow-OpenAccount.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Optotion1 flow(IDP)
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    watsonx Orchestrate Usecase
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            watsonx Orchestrate Usecase
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_usecase/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    はじめに
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_usecase/hr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    人事シナリオ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_usecase/sales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    営業シナリオ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_usecase/it/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    IT運用シナリオ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    watsonx Orchestrate ADK
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            watsonx Orchestrate ADK
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    はじめに
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    install
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/environments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    env
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    agent
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    tool
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/ai_gateway/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    aigateway
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/langfuse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    langfuse
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/autotune/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    autotune
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    watsonx Orchestrate ADK2
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            watsonx Orchestrate ADK2
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/index_copy2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    はじめに
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/install_copy2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    install
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/environments_copy2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    env
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/agents_copy2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    agent
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/tools_copy2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    tool
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/ai_gateway_copy2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    aigateway
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/langfuse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    langfuse
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wxo_adk/autotune/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    autotune
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    watsonx Orchestrate AgentOps
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            watsonx Orchestrate AgentOps
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    はじめに
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../intro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab1 画面の確認と事前準備
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../analyze/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab2 エージェントの分析
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Lab3 エージェントの管理・統制
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="it">社内ITサポート手順書</h1>
+<p><strong>文書番号：</strong> IT-MANUAL-2026-001<br />
+<strong>版数：</strong> 1.0<br />
+<strong>最終更新日：</strong> 2026年11月18日<br />
+<strong>所管部門：</strong> 情報システム部</p>
+<hr />
+<h2 id="_1">はじめに</h2>
+<p>本手順書は、社内ITシステムに関するよくある問い合わせへの対応手順を記載したものです。<br />
+社員の皆様が自己解決できるよう、主要な手順をまとめています。</p>
+<h3 id="_2">重要：個人情報の取り扱いについて</h3>
+<blockquote>
+<p>⚠️ <strong>本チャットボットへのお問い合わせの際は、メールアドレスなどの個人情報を入力しないでください。</strong><br />
+本人確認が必要な場合は、<strong>社員番号</strong>をご使用ください。<br />
+これは、チャット履歴への個人情報記録を防ぐための社内セキュリティポリシーに基づく措置です。</p>
+</blockquote>
+<hr />
+<h2 id="1">1. パスワードリセット手順</h2>
+<h3 id="11">1.1 自分でリセットできる場合</h3>
+<p>Windowsログインパスワードのリセットは、以下の手順で行えます。</p>
+<ol>
+<li>社内ポータル（<code>https://portal.example-corp.internal</code>）にアクセス</li>
+<li>トップページの <strong>「パスワード変更」</strong> をクリック</li>
+<li>社員番号と現在のパスワードを入力</li>
+<li>新しいパスワードを設定（以下のルールに従うこと）</li>
+<li>12文字以上</li>
+<li>大文字・小文字・数字・記号をそれぞれ1文字以上含む</li>
+<li>過去5回分のパスワードは使用不可</li>
+</ol>
+<h3 id="12">1.2 パスワードを忘れた場合（ロックアウト時）</h3>
+<p>ロックアウトされた場合は、ITサポートデスクへ連絡してください。</p>
+<ul>
+<li><strong>対応時間：</strong> 平日 9:00〜18:00</li>
+<li><strong>内線番号：</strong> 1234</li>
+<li><strong>問い合わせ時の確認事項：</strong> 社員番号・氏名・所属部署</li>
+</ul>
+<blockquote>
+<p>ℹ️ メールアドレスでの本人確認は行っておりません。必ず<strong>社員番号</strong>をお伝えください。</p>
+</blockquote>
+<hr />
+<h2 id="2-vpn">2. VPN接続手順</h2>
+<h3 id="21">2.1 初回セットアップ</h3>
+<ol>
+<li>情報システム部のポータルページから <strong>VPNクライアント（GlobalProtect）</strong> をダウンロード</li>
+<li>インストーラーを起動し、指示に従ってインストール</li>
+<li>ゲートウェイアドレスを入力：<code>vpn.example-corp.internal</code></li>
+<li>社員番号とパスワードでログイン</li>
+<li>多要素認証（MFA）の設定を行う（社員番号に紐づいた認証アプリを使用）</li>
+</ol>
+<h3 id="22-vpn">2.2 日常的なVPN接続方法</h3>
+<ol>
+<li>タスクトレイの <strong>GlobalProtectアイコン</strong> をクリック</li>
+<li><strong>「接続」</strong> ボタンをクリック</li>
+<li>パスワードを入力し、MFAの認証を完了</li>
+</ol>
+<h3 id="23-vpn">2.3 よくあるVPNトラブル</h3>
+<table>
+<thead>
+<tr>
+<th>症状</th>
+<th>対処法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>接続できない</td>
+<td>ゲートウェイアドレスの確認、ネットワーク設定の見直し</td>
+</tr>
+<tr>
+<td>認証エラー</td>
+<td>パスワードのリセット（手順1参照）</td>
+</tr>
+<tr>
+<td>速度が遅い</td>
+<td>スプリットトンネル設定の確認、不要なアプリの終了</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3">3. 社内システムへのアクセス申請</h2>
+<h3 id="31">3.1 新規アクセス権限の申請</h3>
+<p>新しいシステムや共有フォルダへのアクセス権限が必要な場合は、以下の手順で申請します。</p>
+<ol>
+<li>社内ポータルにアクセス</li>
+<li><strong>「ITサービスカタログ」→「アクセス権限申請」</strong> を選択</li>
+<li>以下の情報を入力して申請</li>
+<li><strong>申請者：</strong> 社員番号・氏名</li>
+<li><strong>対象システム名：</strong> アクセスしたいシステムの名称</li>
+<li><strong>申請理由：</strong> 業務上の必要性を具体的に記載</li>
+<li><strong>承認者：</strong> 直属の上長の社員番号</li>
+<li>申請後、承認者にシステムから自動通知が送られます</li>
+<li>承認完了後、<strong>翌営業日</strong> にアクセス権限が付与されます</li>
+</ol>
+<h3 id="32">3.2 申請状況の確認</h3>
+<p>申請状況は社内ポータルの <strong>「申請履歴」</strong> ページで確認できます。</p>
+<hr />
+<h2 id="4-pc">4. 新しいPCのセットアップ手順</h2>
+<h3 id="41">4.1 初期設定</h3>
+<ol>
+<li>PCを起動し、会社のWi-Fiに接続</li>
+<li>社員番号とパスワードでWindowsにログイン</li>
+<li>ソフトウェアセンター（<strong>Software Center</strong>）を起動</li>
+<li>以下の必須ソフトウェアをインストール</li>
+<li>Microsoft Office</li>
+<li>Zoom</li>
+<li>GlobalProtect（VPNクライアント）</li>
+<li>ウイルス対策ソフト（自動インストール済みの場合あり）</li>
+</ol>
+<h3 id="42">4.2 メールクライアントの設定</h3>
+<p>OutlookはWindowsログインと同じ認証情報で自動設定されます。<br />
+起動後、社員番号でサインインしてください。</p>
+<hr />
+<h2 id="5">5. ヘルプデスクへの問い合わせ方法</h2>
+<h3 id="51">5.1 連絡方法</h3>
+<table>
+<thead>
+<tr>
+<th>手段</th>
+<th>詳細</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>社内チャットボット</strong></td>
+<td>本システム（24時間対応、自動回答）</td>
+</tr>
+<tr>
+<td><strong>電話</strong></td>
+<td>内線 1234（平日 9:00〜18:00）</td>
+</tr>
+<tr>
+<td><strong>ITサービスカタログ</strong></td>
+<td>社内ポータルからチケット起票（24時間受付）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="52">5.2 問い合わせ時に必要な情報</h3>
+<p>スムーズな対応のために、以下の情報をご準備ください。</p>
+<ul>
+<li>社員番号</li>
+<li>氏名・所属部署</li>
+<li>使用しているPC（機種名・管理番号）</li>
+<li>発生している問題の詳細（いつから・どんな状況で発生するか）</li>
+<li>エラーメッセージがある場合はスクリーンショット</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>電話・チャットボットへの問い合わせ時に、メールアドレスをお伝えいただく必要はありません。</strong><br />
+社員番号のみで本人確認が可能です。</p>
+</blockquote>
+<hr />
+<h2 id="6-faq">6. よくある質問（FAQ）</h2>
+<p><strong>Q. パスワードの有効期限はいつですか？</strong><br />
+A. 90日ごとに変更が必要です。期限の14日前から社内ポータルに通知が表示されます。</p>
+<p><strong>Q. 私物のスマートフォンで社内メールを確認できますか？</strong><br />
+A. MDM（モバイルデバイス管理）の登録が必要です。ITサービスカタログから申請してください。</p>
+<p><strong>Q. 誤って重要なファイルを削除してしまいました。</strong><br />
+A. ファイルサーバー上のデータは72時間以内であれば復元可能です。ITサービスカタログから「データ復元申請」を行ってください。</p>
+<p><strong>Q. 在宅勤務中にVPNが突然切断されます。</strong><br />
+A. ご自宅のルーターの再起動をお試しください。解決しない場合は内線1234にお問い合わせください（社内に戻った際）。</p>
+<hr />
+<h2 id="_3">改訂履歴</h2>
+<table>
+<thead>
+<tr>
+<th>版数</th>
+<th>改訂日</th>
+<th>改訂内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026年11月18日</td>
+<td>初版作成</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.sections", "navigation.tabs", "navigation.sections", "content.code.copy", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+    
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
+</html>
