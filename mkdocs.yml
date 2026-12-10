@@ -89,7 +89,7 @@ nav:
   - Lab1 画面の確認と事前準備: wxo_agentops/intro.md
   - Lab2 エージェントの分析: wxo_agentops/analyze.md
   - Lab3 エージェントの管理・統制: wxo_agentops/control.md
-  - Option 音声エージェント: wxo_agentops/op-voice.md
+  
 
 #- Business sAutomation Workflow:
 #  - はじめに: baw/index.md
